@@ -1,0 +1,1785 @@
+{
+ "date": "2026-12-15T09:12:19.780Z",
+ "node": "v22.23.5",
+ "total": 296,
+ "passed": 296,
+ "failed": [],
+ "results": [
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "Caso nominal ejecutable",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 A",
+   "pass": true,
+   "detail": "obtenido=0.007853981633974483 ref=0.007853981634 dif=2.55e-14 tol(½ulp)=5.08e-13"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 V0",
+   "pass": true,
+   "detail": "obtenido=0.003926990816987242 ref=0.003926990817 dif=1.28e-14 tol(½ulp)=5.04e-13"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 V0_L",
+   "pass": true,
+   "detail": "obtenido=3.926990816987242 ref=3.926990817 dif=1.28e-11 tol(½ulp)=5.04e-10"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 Vs0_mL",
+   "pass": true,
+   "detail": "obtenido=3.926990816987242 ref=3.926990817 dif=1.28e-11 tol(½ulp)=5.04e-10"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 ms0_g",
+   "pass": true,
+   "detail": "obtenido=9.817477042468106 ref=9.817477042 dif=4.68e-10 tol(½ulp)=5.10e-10"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 ml0_kg",
+   "pass": true,
+   "detail": "obtenido=3.911294634691744 ref=3.911294635 dif=3.08e-10 tol(½ulp)=5.04e-10"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 m0_kg",
+   "pass": true,
+   "detail": "obtenido=3.921112111734212 ref=3.921112112 dif=2.66e-10 tol(½ulp)=5.04e-10"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 N0",
+   "pass": true,
+   "detail": "obtenido=60000000.00000001 ref=60000000 dif=7.45e-9 tol(½ulp)=5.00e-1"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 drho",
+   "pass": true,
+   "detail": "obtenido=1503 ref=1503 dif=0.00e+0 tol(½ulp)=5.00e-1"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 Fg",
+   "pass": true,
+   "detail": "obtenido=1.6051574964435352e-9 ref=1.6051575e-9 dif=3.56e-18 tol(½ulp)=5.00e-17"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 Fb",
+   "pass": true,
+   "detail": "obtenido=6.401368095816818e-10 ref=6.4013681e-10 dif=4.18e-19 tol(½ulp)=5.00e-18"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 Fef",
+   "pass": true,
+   "detail": "obtenido=9.650206868618534e-10 ref=9.6502069e-10 dif=3.14e-18 tol(½ulp)=5.00e-18"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 FD",
+   "pass": true,
+   "detail": "obtenido=9.65020686868192e-10 ref=9.6502069e-10 dif=3.13e-18 tol(½ulp)=5.00e-18"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 a0",
+   "pass": true,
+   "detail": "obtenido=5.897772000000001 ref=5.897772 dif=8.88e-16 tol(½ulp)=5.00e-7"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 vS_mms",
+   "pass": true,
+   "detail": "obtenido=2.300941011235955 ref=2.300941011 dif=2.36e-10 tol(½ulp)=5.02e-10"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 ReS",
+   "pass": true,
+   "detail": "obtenido=0.1288785498990027 ref=0.128878550 dif=1.01e-10 tol(½ulp)=5.00e-10"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 vt_mms",
+   "pass": true,
+   "detail": "obtenido=2.221343927902802 ref=2.221343928 dif=9.72e-11 tol(½ulp)=5.02e-10"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 Re",
+   "pass": true,
+   "detail": "obtenido=0.12442021888309517 ref=0.124420219 dif=1.17e-10 tol(½ulp)=5.00e-10"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 CD",
+   "pass": true,
+   "detail": "obtenido=199.8066601927037 ref=199.806660 dif=1.93e-7 tol(½ulp)=5.00e-7"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 iterations",
+   "pass": true,
+   "detail": "obtenido=6 ref=6 dif=0.00e+0 tol(½ulp)=5.00e-1"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 Ar",
+   "pass": true,
+   "detail": "obtenido=2.319813898182049 ref=2.319813898 dif=1.82e-10 tol(½ulp)=5.02e-10"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 n",
+   "pass": true,
+   "detail": "obtenido=4.65 ref=4.65 dif=0.00e+0 tol(½ulp)=5.00e-3"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 vh_mms",
+   "pass": true,
+   "detail": "obtenido=2.2110335128732195 ref=2.211033513 dif=1.27e-10 tol(½ulp)=5.02e-10"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 dh_pct",
+   "pass": true,
+   "detail": "obtenido=0.4641521243095692 ref=0.464152124 dif=3.10e-10 tol(½ulp)=5.00e-10"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 vb",
+   "pass": true,
+   "detail": "obtenido=0.000003691207867901869 ref=0.000003691208 dif=1.32e-13 tol(½ulp)=5.00e-13"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 tlibre",
+   "pass": true,
+   "detail": "obtenido=225.08896246069202 ref=225.088962 dif=4.61e-7 tol(½ulp)=5.00e-7"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 th",
+   "pass": true,
+   "detail": "obtenido=226.13858952786936 ref=226.138590 dif=4.72e-7 tol(½ulp)=5.00e-7"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 tf",
+   "pass": true,
+   "detail": "obtenido=225.76169187865625 ref=225.761692 dif=1.21e-7 tol(½ulp)=5.00e-7"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 tf_min",
+   "pass": true,
+   "detail": "obtenido=3.7626948646442706 ref=3.762695 dif=1.35e-7 tol(½ulp)=5.00e-7"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 hbf_mm",
+   "pass": true,
+   "detail": "obtenido=0.8333333333333334 ref=0.833333333 dif=3.33e-10 tol(½ulp)=5.01e-10"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 Vbf_mL",
+   "pass": true,
+   "detail": "obtenido=6.544984694978737 ref=6.544984695 dif=2.13e-11 tol(½ulp)=5.07e-10"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 Vcf_L",
+   "pass": true,
+   "detail": "obtenido=3.9204458322922626 ref=3.920445832 dif=2.92e-10 tol(½ulp)=5.04e-10"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 msb_g",
+   "pass": true,
+   "detail": "obtenido=9.817477042468106 ref=9.817477042 dif=4.68e-10 tol(½ulp)=5.10e-10"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 mlb_g",
+   "pass": true,
+   "detail": "obtenido=2.6101398963575204 ref=2.610139896 dif=3.58e-10 tol(½ulp)=5.03e-10"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 mwet_g",
+   "pass": true,
+   "detail": "obtenido=12.427616938825626 ref=12.427616939 dif=1.74e-10 tol(½ulp)=5.12e-10"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 Rliq_pct",
+   "pass": true,
+   "detail": "obtenido=99.93326659993325 ref=99.9332666 dif=6.67e-11 tol(½ulp)=5.01e-8"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 Psed_pct",
+   "pass": true,
+   "detail": "obtenido=100 ref=100 dif=0.00e+0 tol(½ulp)=5.00e-1"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 mdot_gs",
+   "pass": true,
+   "detail": "obtenido=0.04348601820252508 ref=0.043486018 dif=2.03e-10 tol(½ulp)=5.00e-10"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 taup_ms",
+   "pass": true,
+   "detail": "obtenido=0.39013732833957554 ref=0.390137 dif=3.28e-7 tol(½ulp)=5.00e-7"
+  },
+  {
+   "group": "F02-1 Referencias §77 (½ unidad de la última cifra publicada)",
+   "name": "§77 t99_ms",
+   "pass": true,
+   "detail": "obtenido=1.7966487929104598 ref=1.79665 dif=1.21e-6 tol(½ulp)=5.00e-6"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind A",
+   "pass": true,
+   "detail": "obtenido=0.007853981633974483 esperado=0.007853981633974483 dif_rel=0.00e+0 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind V0",
+   "pass": true,
+   "detail": "obtenido=0.003926990816987242 esperado=0.003926990816987242 dif_rel=0.00e+0 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind Vp",
+   "pass": true,
+   "detail": "obtenido=6.544984694978736e-14 esperado=6.544984694978736e-14 dif_rel=0.00e+0 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind Ap",
+   "pass": true,
+   "detail": "obtenido=1.9634954084936207e-9 esperado=1.9634954084936207e-9 dif_rel=0.00e+0 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind mp",
+   "pass": true,
+   "detail": "obtenido=1.636246173744684e-10 esperado=1.636246173744684e-10 dif_rel=0.00e+0 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind Vs0",
+   "pass": true,
+   "detail": "obtenido=0.000003926990816987242 esperado=0.000003926990816987242 dif_rel=0.00e+0 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind Vl0",
+   "pass": true,
+   "detail": "obtenido=0.003923063826170255 esperado=0.003923063826170255 dif_rel=0.00e+0 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind ms0",
+   "pass": true,
+   "detail": "obtenido=0.009817477042468105 esperado=0.009817477042468103 dif_rel=1.77e-16 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind ml0",
+   "pass": true,
+   "detail": "obtenido=3.911294634691744 esperado=3.9112946346917434 dif_rel=1.14e-16 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind m0",
+   "pass": true,
+   "detail": "obtenido=3.921112111734212 esperado=3.9211121117342116 dif_rel=1.13e-16 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind N0",
+   "pass": true,
+   "detail": "obtenido=60000000.00000001 esperado=60000000 dif_rel=1.24e-16 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind Cs0",
+   "pass": true,
+   "detail": "obtenido=2.5 esperado=2.5 dif_rel=0.00e+0 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind rho_sus",
+   "pass": true,
+   "detail": "obtenido=998.503 esperado=998.503 dif_rel=0.00e+0 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind nu",
+   "pass": true,
+   "detail": "obtenido=8.926780341023068e-7 esperado=8.92678034102307e-7 dif_rel=1.19e-16 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind HD",
+   "pass": true,
+   "detail": "obtenido=5 esperado=5 dif_rel=0.00e+0 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind lam",
+   "pass": true,
+   "detail": "obtenido=0.0005 esperado=0.0005 dif_rel=0.00e+0 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind S",
+   "pass": true,
+   "detail": "obtenido=2.507522567703109 esperado=2.507522567703109 dif_rel=0.00e+0 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind Fg",
+   "pass": true,
+   "detail": "obtenido=1.6051574964435352e-9 esperado=1.605157496443535e-9 dif_rel=1.29e-16 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind Fb",
+   "pass": true,
+   "detail": "obtenido=6.401368095816818e-10 esperado=6.401368095816817e-10 dif_rel=1.62e-16 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind Fef",
+   "pass": true,
+   "detail": "obtenido=9.650206868618534e-10 esperado=9.650206868618532e-10 dif_rel=2.14e-16 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind a0acc",
+   "pass": true,
+   "detail": "obtenido=5.897772 esperado=5.897772 dif_rel=0.00e+0 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind vS",
+   "pass": true,
+   "detail": "obtenido=0.0023009410112359552 esperado=0.0023009410112359552 dif_rel=0.00e+0 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind ReS",
+   "pass": true,
+   "detail": "obtenido=0.1288785498990027 esperado=0.12887854989900266 dif_rel=2.15e-16 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind CDS",
+   "pass": true,
+   "detail": "obtenido=186.22183457842988 esperado=186.22183457842993 dif_rel=3.05e-16 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind Ar",
+   "pass": true,
+   "detail": "obtenido=2.319813898182049 esperado=2.3198138981820478 dif_rel=5.74e-16 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind K_McCabe",
+   "pass": true,
+   "detail": "obtenido=1.323785791312454 esperado=1.3237857913124538 dif_rel=1.68e-16 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind taup",
+   "pass": true,
+   "detail": "obtenido=0.00039013732833957556 esperado=0.0003901373283395755 dif_rel=1.39e-16 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind t90",
+   "pass": true,
+   "detail": "obtenido=0.0008983243964552302 esperado=0.00089832439645523 dif_rel=2.41e-16 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind t95",
+   "pass": true,
+   "detail": "obtenido=0.0011687469856249961 esperado=0.0011687469856249966 dif_rel=3.71e-16 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind t99",
+   "pass": true,
+   "detail": "obtenido=0.0017966487929104598 esperado=0.00179664879291046 dif_rel=1.21e-16 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind t999",
+   "pass": true,
+   "detail": "obtenido=0.00269497318936569 esperado=0.00269497318936569 dif_rel=0.00e+0 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind hbf",
+   "pass": true,
+   "detail": "obtenido=0.0008333333333333334 esperado=0.0008333333333333334 dif_rel=0.00e+0 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind rho_b",
+   "pass": true,
+   "detail": "obtenido=1898.8 esperado=1898.8 dif_rel=0.00e+0 tol=1e-12"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind vt_exact",
+   "pass": true,
+   "detail": "obtenido=0.002221343927902802 esperado=0.0022213439278885496 dif_rel=6.42e-12 tol=1e-10"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind Re",
+   "pass": true,
+   "detail": "obtenido=0.12442021888309517 esperado=0.12442021888309514 dif_rel=2.23e-16 tol=1e-10"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind CD",
+   "pass": true,
+   "detail": "obtenido=199.8066601927037 esperado=199.8066601927038 dif_rel=4.27e-16 tol=1e-10"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind FD",
+   "pass": true,
+   "detail": "obtenido=9.65020686868192e-10 esperado=9.650206868681919e-10 dif_rel=2.14e-16 tol=1e-10"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind vh",
+   "pass": true,
+   "detail": "obtenido=0.0022110335128732194 esperado=0.0022110335128732194 dif_rel=0.00e+0 tol=1e-10"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind fh",
+   "pass": true,
+   "detail": "obtenido=0.9953584787569043 esperado=0.9953584787569043 dif_rel=0.00e+0 tol=1e-10"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind Js",
+   "pass": true,
+   "detail": "obtenido=0.0000022110335128732195 esperado=0.000002211033512873219 dif_rel=1.92e-16 tol=1e-10"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind Gs",
+   "pass": true,
+   "detail": "obtenido=0.005527583782183048 esperado=0.005527583782183048 dif_rel=0.00e+0 tol=1e-10"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind vb",
+   "pass": true,
+   "detail": "obtenido=0.000003691207867901869 esperado=0.0000036912078679018683 dif_rel=2.29e-16 tol=1e-10"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind tlibre",
+   "pass": true,
+   "detail": "obtenido=225.08896246069202 esperado=225.08896246069207 dif_rel=2.53e-16 tol=1e-10"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind th",
+   "pass": true,
+   "detail": "obtenido=226.13858952786936 esperado=226.13858952786939 dif_rel=1.26e-16 tol=1e-10"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind tf",
+   "pass": true,
+   "detail": "obtenido=225.76169187865625 esperado=225.76169187865625 dif_rel=0.00e+0 tol=1e-10"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind Vb_f",
+   "pass": true,
+   "detail": "obtenido=0.000006544984694978737 esperado=0.000006544984694978736 dif_rel=1.29e-16 tol=1e-10"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind Vc_f",
+   "pass": true,
+   "detail": "obtenido=0.003920445832292263 esperado=0.003920445832292263 dif_rel=0.00e+0 tol=1e-10"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind msb_f",
+   "pass": true,
+   "detail": "obtenido=0.009817477042468105 esperado=0.009817477042468103 dif_rel=1.77e-16 tol=1e-10"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind mlb_f",
+   "pass": true,
+   "detail": "obtenido=0.0026101398963575204 esperado=0.00261013989635752 dif_rel=1.66e-16 tol=1e-10"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind mwet",
+   "pass": true,
+   "detail": "obtenido=0.012427616938825626 esperado=0.012427616938825624 dif_rel=1.40e-16 tol=1e-10"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind Rliq_f",
+   "pass": true,
+   "detail": "obtenido=99.93326659993325 esperado=99.93326659993326 dif_rel=1.42e-16 tol=1e-10"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind mdot",
+   "pass": true,
+   "detail": "obtenido=0.00004348601820252508 esperado=0.000043486018202525076 dif_rel=1.56e-16 tol=1e-10"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind dv_pct",
+   "pass": true,
+   "detail": "obtenido=3.459327420584216 esperado=3.4593274205842226 dif_rel=1.93e-15 tol=1e-10"
+  },
+  {
+   "group": "F02-2 Referencias independientes (mpmath, Fase 01)",
+   "name": "ind δh (%)",
+   "pass": true,
+   "detail": "obtenido=0.4641521243095692 esperado=0.4641521243095725 dif_rel=7.06e-15 tol=1e-9"
+  },
+  {
+   "group": "F02-3 Solucionador de Schiller–Naumann",
+   "name": "Punto fijo converge en 6 iteraciones (como el Excel)",
+   "pass": true,
+   "detail": "iter=6"
+  },
+  {
+   "group": "F02-3 Solucionador de Schiller–Naumann",
+   "name": "Tabla de convergencia con 6 filas y última CONVERGIDO",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-3 Solucionador de Schiller–Naumann",
+   "name": "Bisección = raíz exacta",
+   "pass": true,
+   "detail": "obtenido=0.0022213439278885683 esperado=0.0022213439278885496 dif_rel=8.40e-15 tol=1e-12"
+  },
+  {
+   "group": "F02-3 Solucionador de Schiller–Naumann",
+   "name": "Punto fijo vs bisección",
+   "pass": true,
+   "detail": "obtenido=0.002221343927902802 esperado=0.0022213439278885683 dif_rel=6.41e-12 tol=1e-10"
+  },
+  {
+   "group": "F02-3 Solucionador de Schiller–Naumann",
+   "name": "Bisección valida su raíz por residuo (no por número de iteraciones)",
+   "pass": true,
+   "detail": "res=8.481590362134583e-15 iter=44"
+  },
+  {
+   "group": "F02-3 Solucionador de Schiller–Naumann",
+   "name": "Residuo relativo de Arquímedes < 1e-7 (§79)",
+   "pass": true,
+   "detail": "6.568079413682426e-12"
+  },
+  {
+   "group": "F02-3 Solucionador de Schiller–Naumann",
+   "name": "Balance terminal |Fef−FD|/Fef < 1e-9",
+   "pass": true,
+   "detail": "6.568444718637684e-12"
+  },
+  {
+   "group": "F02-3 Solucionador de Schiller–Naumann",
+   "name": "FD por CD (½CDρfApv²) = FD sin división",
+   "pass": true,
+   "detail": "obtenido=9.650206868681919e-10 esperado=9.65020686868192e-10 dif_rel=2.14e-16 tol=1e-13"
+  },
+  {
+   "group": "F02-3 Solucionador de Schiller–Naumann",
+   "name": "vt < vt,S",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-3 Solucionador de Schiller–Naumann",
+   "name": "Advertencia de Stokes con el texto exigido (ReS = 0.1289 > 0.1)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-3 Solucionador de Schiller–Naumann",
+   "name": "Criterio K de McCabe: régimen de Stokes (K = 1.32 < 2.6)",
+   "pass": true,
+   "detail": "Stokes (K < 2.6)"
+  },
+  {
+   "group": "F02-3 Solucionador de Schiller–Naumann",
+   "name": "Punto fijo y bisección coinciden en todo el rango (dif. rel. < 1e-8)",
+   "pass": true,
+   "detail": "max=1.82e-9"
+  },
+  {
+   "group": "F02-4 Richardson–Zaki (variante del Excel)",
+   "name": "n = 4.65 en Re = 0.1999",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-4 Richardson–Zaki (variante del Excel)",
+   "name": "n en Re = 0.2 (tramo 2)",
+   "pass": true,
+   "detail": "obtenido=4.6176581299461965 esperado=4.6176581299461965 dif_rel=0.00e+0 tol=1e-15"
+  },
+  {
+   "group": "F02-4 Richardson–Zaki (variante del Excel)",
+   "name": "Salto en Re = 0.2: 4.6177 (Fase 01)",
+   "pass": true,
+   "detail": "obtenido=4.6176581299461965 esperado=4.617658129946196 dif_rel=1.92e-16 tol=1e-14"
+  },
+  {
+   "group": "F02-4 Richardson–Zaki (variante del Excel)",
+   "name": "Continuidad en Re = 1",
+   "pass": true,
+   "detail": "obtenido=4.4 esperado=4.4 dif_rel=0.00e+0 tol=1e-15"
+  },
+  {
+   "group": "F02-4 Richardson–Zaki (variante del Excel)",
+   "name": "n por debajo de 500",
+   "pass": true,
+   "detail": "obtenido=2.3635008504608215 esperado=2.3635008504608215 dif_rel=0.00e+0 tol=1e-15"
+  },
+  {
+   "group": "F02-4 Richardson–Zaki (variante del Excel)",
+   "name": "n = 2.4 en Re = 500",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-4 Richardson–Zaki (variante del Excel)",
+   "name": "Clasificación nominal: influencia estimada baja",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-4 Richardson–Zaki (variante del Excel)",
+   "name": "Escenario 5 %: vh",
+   "pass": true,
+   "detail": "obtenido=0.0017499698631797472 esperado=0.0017499698631797472 dif_rel=0.00e+0 tol=1e-10"
+  },
+  {
+   "group": "F02-4 Richardson–Zaki (variante del Excel)",
+   "name": "Escenario 5 %: tf",
+   "pass": true,
+   "detail": "obtenido=261.9092722548536 esperado=261.9092722548536 dif_rel=0.00e+0 tol=1e-10"
+  },
+  {
+   "group": "F02-4 Richardson–Zaki (variante del Excel)",
+   "name": "Escenario 10 %: vh",
+   "pass": true,
+   "detail": "obtenido=0.0013609540863110448 esperado=0.0013609540863110444 dif_rel=3.19e-16 tol=1e-10"
+  },
+  {
+   "group": "F02-4 Richardson–Zaki (variante del Excel)",
+   "name": "Escenario 10 %: tf",
+   "pass": true,
+   "detail": "obtenido=306.15776891935343 esperado=306.15776891935354 dif_rel=3.71e-16 tol=1e-10"
+  },
+  {
+   "group": "F02-4 Richardson–Zaki (variante del Excel)",
+   "name": "5 %: clasificación «apreciable», no error",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-5 Período de aceleración (§17)",
+   "name": "Rt = t99/tlibre < 1 % ⇒ velocidad constante válida",
+   "pass": true,
+   "detail": "0.0007981949773411099"
+  },
+  {
+   "group": "F02-5 Período de aceleración (§17)",
+   "name": "v(t99) = 0.99·vt,S",
+   "pass": true,
+   "detail": "obtenido=0.0022779316011235957 esperado=0.0022779316011235957 dif_rel=0.00e+0 tol=1e-12"
+  },
+  {
+   "group": "F02-6 Validaciones y casos límite",
+   "name": "Δρ = 0: velocidad cero, sin tiempo finito, no ejecutable",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-6 Validaciones y casos límite",
+   "name": "Δρ = 0: sin NaN en Arquímedes (residuo null)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-6 Validaciones y casos límite",
+   "name": "ρp < ρf: flotación, fuera de alcance, sin descenso",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-6 Validaciones y casos límite",
+   "name": "α₀ = 0: vt disponible, sin inventario ni lecho, no ejecutable",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-6 Validaciones y casos límite",
+   "name": "α₀ ≥ αb: corrida bloqueada",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-6 Validaciones y casos límite",
+   "name": "Entrada inválida dp = NaN detectada",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-6 Validaciones y casos límite",
+   "name": "Entrada inválida dp = Infinity detectada",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-6 Validaciones y casos límite",
+   "name": "Entrada inválida dp = -1 detectada",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-6 Validaciones y casos límite",
+   "name": "Entrada inválida dp = undefined detectada",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-6 Validaciones y casos límite",
+   "name": "εb = 1 rechazada",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-6 Validaciones y casos límite",
+   "name": "ψ ≠ 1 rechazada",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-6 Validaciones y casos límite",
+   "name": "dp fuera de rango (300 µm) rechazado",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-6 Validaciones y casos límite",
+   "name": "α₀ = 10 % dentro del rango",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-6 Validaciones y casos límite",
+   "name": "Re ≥ 800 (dp = 5 mm): error explícito y corrida bloqueada",
+   "pass": true,
+   "detail": "Re=3243.2344965341313"
+  },
+  {
+   "group": "F02-6 Validaciones y casos límite",
+   "name": "Rt ≥ 1 %: aproximación de velocidad constante bloqueada",
+   "pass": true,
+   "detail": "Rt=7909.202999343936"
+  },
+  {
+   "group": "F02-6 Validaciones y casos límite",
+   "name": "λ > 0.01: advertencia de confinamiento",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-6 Validaciones y casos límite",
+   "name": "Modo agua con T ≠ 25 °C: error explícito (sin datos verificados)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-6 Validaciones y casos límite",
+   "name": "Modo personalizado: T no altera ρf ni μ",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-6 Validaciones y casos límite",
+   "name": "Deslizador Δρ: ρf fija y ρp = ρf + Δρ",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-6 Validaciones y casos límite",
+   "name": "Modo libre con δh ≥ 1 %: recomienda el modo obstaculizado",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-6 Validaciones y casos límite",
+   "name": "Modo libre 0.01 %: w = vt y sin recomendación",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-7 Conversión de unidades",
+   "name": "Factores exigidos",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-7 Conversión de unidades",
+   "name": "Volumen de lecho εb=0.36 = Vs0/(1−εb)·1e6",
+   "pass": true,
+   "detail": "obtenido=6.135923151542566 esperado=6.135923151542565 dif_rel=1.45e-16 tol=1e-13"
+  },
+  {
+   "group": "F02-7 Conversión de unidades",
+   "name": "Volumen de lecho εb=0.38 = Vs0/(1−εb)·1e6",
+   "pass": true,
+   "detail": "obtenido=6.333856156431035 esperado=6.333856156431035 dif_rel=0.00e+0 tol=1e-13"
+  },
+  {
+   "group": "F02-7 Conversión de unidades",
+   "name": "Volumen de lecho εb=0.4 = Vs0/(1−εb)·1e6",
+   "pass": true,
+   "detail": "obtenido=6.544984694978737 esperado=6.544984694978737 dif_rel=0.00e+0 tol=1e-13"
+  },
+  {
+   "group": "F02-7 Conversión de unidades",
+   "name": "Volumen de lecho εb=0.4 = Excel C320",
+   "pass": true,
+   "detail": "obtenido=6.544984694978737 esperado=6.54498469497874 dif_rel=4.07e-16 tol=1e-13"
+  },
+  {
+   "group": "F02-7 Conversión de unidades",
+   "name": "Volumen de lecho εb=0.42 = Vs0/(1−εb)·1e6",
+   "pass": true,
+   "detail": "obtenido=6.770673822391795 esperado=6.770673822391795 dif_rel=0.00e+0 tol=1e-13"
+  },
+  {
+   "group": "F02-7 Conversión de unidades",
+   "name": "Volumen de lecho εb=0.45 = Vs0/(1−εb)·1e6",
+   "pass": true,
+   "detail": "obtenido=7.139983303613167 esperado=7.139983303613167 dif_rel=0.00e+0 tol=1e-13"
+  },
+  {
+   "group": "F02-7 Conversión de unidades",
+   "name": "Volumen de lecho εb=0.48 = Vs0/(1−εb)·1e6",
+   "pass": true,
+   "detail": "obtenido=7.551905417283156 esperado=7.551905417283157 dif_rel=1.18e-16 tol=1e-13"
+  },
+  {
+   "group": "F02-7 Conversión de unidades",
+   "name": "Volumen de lecho εb=0.5 = Vs0/(1−εb)·1e6",
+   "pass": true,
+   "detail": "obtenido=7.853981633974484 esperado=7.853981633974484 dif_rel=0.00e+0 tol=1e-13"
+  },
+  {
+   "group": "F02-8 Pruebas físicas (§80)",
+   "name": "↑dp ⇒ ↑vt (10–200 µm)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-8 Pruebas físicas (§80)",
+   "name": "↑ρp ⇒ ↑vt (1100–4000)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-8 Pruebas físicas (§80)",
+   "name": "↑μ ⇒ ↓vt (0.4–5 mPa·s)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-8 Pruebas físicas (§80)",
+   "name": "↑α₀ ⇒ ↓vh (0.01–10 %)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-8 Pruebas físicas (§80)",
+   "name": "α₀ → 0 ⇒ vh → vt",
+   "pass": true,
+   "detail": "obtenido=0.0022213439175735534 esperado=0.002221343927902802 dif_rel=4.65e-9 tol=1e-8"
+  },
+  {
+   "group": "F02-8 Pruebas físicas (§80)",
+   "name": "Δρ → 0 ⇒ vt → 0",
+   "pass": true,
+   "detail": "1.5308988446678023e-12"
+  },
+  {
+   "group": "F02-8 Pruebas físicas (§80)",
+   "name": "↑H₀ ⇒ ↑tf",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-8 Pruebas físicas (§80)",
+   "name": "Cambiar D cambia A e inventario pero no vt",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-8 Pruebas físicas (§80)",
+   "name": "↑εb ⇒ ↑volumen de lecho (masa fija)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-8 Pruebas físicas (§80)",
+   "name": "La interfase desciende con w",
+   "pass": true,
+   "detail": "obtenido=0.0022110335128732194 esperado=0.0022110335128732194 dif_rel=0.00e+0 tol=1e-12"
+  },
+  {
+   "group": "F02-8 Pruebas físicas (§80)",
+   "name": "El lecho crece con vb",
+   "pass": true,
+   "detail": "obtenido=0.0000036912078679018696 esperado=0.000003691207867901869 dif_rel=1.15e-16 tol=1e-9"
+  },
+  {
+   "group": "F02-8 Pruebas físicas (§80)",
+   "name": "Masa de sólidos constante",
+   "pass": true,
+   "detail": "1.734723475976807e-18"
+  },
+  {
+   "group": "F02-8 Pruebas físicas (§80)",
+   "name": "Masa de líquido constante",
+   "pass": true,
+   "detail": "8.881784197001252e-16"
+  },
+  {
+   "group": "F02-8 Pruebas físicas (§80)",
+   "name": "Volumen total constante",
+   "pass": true,
+   "detail": "8.673617379884035e-19"
+  },
+  {
+   "group": "F02-8 Pruebas físicas (§80)",
+   "name": "Suma de alturas = H₀",
+   "pass": true,
+   "detail": "1.1102230246251565e-16"
+  },
+  {
+   "group": "F02-8 Pruebas físicas (§80)",
+   "name": "Balance global",
+   "pass": true,
+   "detail": "8.881784197001252e-16"
+  },
+  {
+   "group": "F02-8 Pruebas físicas (§80)",
+   "name": "Sin alturas ni masas negativas",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-8 Pruebas físicas (§80)",
+   "name": "Partículas depositadas inmóviles",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-8 Pruebas físicas (§80)",
+   "name": "Estado final coherente (hs = 0, F = 1, frontera líquido–lecho, velocidades 0)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-8 Pruebas físicas (§80)",
+   "name": "hb final = hb,f",
+   "pass": true,
+   "detail": "obtenido=0.0008333333333333334 esperado=0.0008333333333333334 dif_abs=0.00e+0 tol=1e-10"
+  },
+  {
+   "group": "F02-8 Pruebas físicas (§80)",
+   "name": "zi final = hb,f",
+   "pass": true,
+   "detail": "obtenido=0.0008333333333333526 esperado=0.0008333333333333334 dif_abs=1.92e-17 tol=1e-10"
+  },
+  {
+   "group": "F02-8 Pruebas físicas (§80)",
+   "name": "tf = (H₀ − hb,f)/w (forma equivalente)",
+   "pass": true,
+   "detail": "obtenido=225.76169187865622 esperado=225.76169187865625 dif_rel=1.26e-16 tol=1e-14"
+  },
+  {
+   "group": "F02-8 Pruebas físicas (§80)",
+   "name": "ṁ = ms0/tf = ρp·αb·A·vb",
+   "pass": true,
+   "detail": "obtenido=0.00004348601820252509 esperado=0.00004348601820252508 dif_rel=1.56e-16 tol=1e-12"
+  },
+  {
+   "group": "F02-8 Pruebas físicas (§80)",
+   "name": "Sensibilidad usa las mismas ecuaciones (caso nominal idéntico)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F02-8 Pruebas físicas (§80)",
+   "name": "Sensibilidad 200 µm vs Excel Curvas!I130 (punto fijo, tol 1e-8)",
+   "pass": true,
+   "detail": "obtenido=0.02476213966123966 esperado=0.0247621397010056 dif_rel=1.61e-9 tol=1e-8"
+  },
+  {
+   "group": "F02-8 Pruebas físicas (§80)",
+   "name": "Sensibilidad 200 µm vs Excel Curvas!I130 (bisección)",
+   "pass": true,
+   "detail": "obtenido=0.024762139701003584 esperado=0.0247621397010056 dif_rel=8.14e-14 tol=1e-12"
+  },
+  {
+   "group": "F02-8 Pruebas físicas (§80)",
+   "name": "Sensibilidad 200 µm tf vs Excel Curvas!AU130 (bisección)",
+   "pass": true,
+   "detail": "obtenido=20.23336927971953 esperado=20.2333692797178 dif_rel=8.55e-14 tol=1e-12"
+  },
+  {
+   "group": "F02-8 Pruebas físicas (§80)",
+   "name": "tf(α₀) calculado sin suponer monotonía (informativo)",
+   "pass": true,
+   "detail": "225.156, 225.762, 231.927, 261.909, 306.158"
+  },
+  {
+   "group": "F03-1 Los 101 estados del Excel (tolerancias §79)",
+   "name": "101 estados",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-1 Los 101 estados del Excel (tolerancias §79)",
+   "name": "t: máx |motor − Excel| ≤ 0.000001",
+   "pass": true,
+   "detail": "max=5.12e-13 en paso 88"
+  },
+  {
+   "group": "F03-1 Los 101 estados del Excel (tolerancias §79)",
+   "name": "hc: máx |motor − Excel| ≤ 1e-10",
+   "pass": true,
+   "detail": "max=3.89e-16 en paso 59"
+  },
+  {
+   "group": "F03-1 Los 101 estados del Excel (tolerancias §79)",
+   "name": "hs: máx |motor − Excel| ≤ 1e-10",
+   "pass": true,
+   "detail": "max=8.33e-17 en paso 86"
+  },
+  {
+   "group": "F03-1 Los 101 estados del Excel (tolerancias §79)",
+   "name": "hb: máx |motor − Excel| ≤ 1e-10",
+   "pass": true,
+   "detail": "max=6.51e-19 en paso 79"
+  },
+  {
+   "group": "F03-1 Los 101 estados del Excel (tolerancias §79)",
+   "name": "zi: máx |motor − Excel| ≤ 1e-10",
+   "pass": true,
+   "detail": "max=3.89e-16 en paso 26"
+  },
+  {
+   "group": "F03-1 Los 101 estados del Excel (tolerancias §79)",
+   "name": "F: máx |motor − Excel| ≤ 1e-10",
+   "pass": true,
+   "detail": "max=1.11e-16 en paso 54"
+  },
+  {
+   "group": "F03-1 Los 101 estados del Excel (tolerancias §79)",
+   "name": "msB: máx |motor − Excel| ≤ 1e-10",
+   "pass": true,
+   "detail": "max=6.94e-18 en paso 80"
+  },
+  {
+   "group": "F03-1 Los 101 estados del Excel (tolerancias §79)",
+   "name": "msSu: máx |motor − Excel| ≤ 1e-10",
+   "pass": true,
+   "detail": "max=6.94e-18 en paso 0"
+  },
+  {
+   "group": "F03-1 Los 101 estados del Excel (tolerancias §79)",
+   "name": "mlC: máx |motor − Excel| ≤ 1e-8",
+   "pass": true,
+   "detail": "max=5.33e-15 en paso 79"
+  },
+  {
+   "group": "F03-1 Los 101 estados del Excel (tolerancias §79)",
+   "name": "mlSu: máx |motor − Excel| ≤ 1e-8",
+   "pass": true,
+   "detail": "max=5.33e-15 en paso 12"
+  },
+  {
+   "group": "F03-1 Los 101 estados del Excel (tolerancias §79)",
+   "name": "mlB: máx |motor − Excel| ≤ 1e-8",
+   "pass": true,
+   "detail": "max=5.20e-18 en paso 97"
+  },
+  {
+   "group": "F03-1 Los 101 estados del Excel (tolerancias §79)",
+   "name": "Balance de sólidos en los 101 estados",
+   "pass": true,
+   "detail": "1.734723475976807e-18"
+  },
+  {
+   "group": "F03-1 Los 101 estados del Excel (tolerancias §79)",
+   "name": "Balance de líquido en los 101 estados",
+   "pass": true,
+   "detail": "8.881784197001252e-16"
+  },
+  {
+   "group": "F03-1 Los 101 estados del Excel (tolerancias §79)",
+   "name": "Balance de volumen en los 101 estados",
+   "pass": true,
+   "detail": "8.673617379884035e-19"
+  },
+  {
+   "group": "F03-1 Los 101 estados del Excel (tolerancias §79)",
+   "name": "Balance de altura en los 101 estados",
+   "pass": true,
+   "detail": "1.1102230246251565e-16"
+  },
+  {
+   "group": "F03-1 Los 101 estados del Excel (tolerancias §79)",
+   "name": "Balance global en los 101 estados",
+   "pass": true,
+   "detail": "8.881784197001252e-16"
+  },
+  {
+   "group": "F03-1 Los 101 estados del Excel (tolerancias §79)",
+   "name": "Último estado FINALIZADO con frontera líquido–lecho",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-2 Estados de referencia §78",
+   "name": "0 %: t (s)",
+   "pass": true,
+   "detail": "obtenido=0 ref=0 dif=0.00e+0 tol(½ulp)=5.00e-1"
+  },
+  {
+   "group": "F03-2 Estados de referencia §78",
+   "name": "0 %: interfase (cm)",
+   "pass": true,
+   "detail": "obtenido=50 ref=50.000000 dif=0.00e+0 tol(½ulp)=5.00e-7"
+  },
+  {
+   "group": "F03-2 Estados de referencia §78",
+   "name": "0 %: masa sedimentada (g)",
+   "pass": true,
+   "detail": "obtenido=0 ref=0 dif=0.00e+0 tol(½ulp)=5.00e-1"
+  },
+  {
+   "group": "F03-2 Estados de referencia §78",
+   "name": "0 %: lecho (mm)",
+   "pass": true,
+   "detail": "obtenido=0 ref=0 dif=0.00e+0 tol(½ulp)=5.00e-1"
+  },
+  {
+   "group": "F03-2 Estados de referencia §78",
+   "name": "25 %: t (s)",
+   "pass": true,
+   "detail": "obtenido=56.44042296966406 ref=56.440423 dif=3.03e-8 tol(½ulp)=5.00e-7"
+  },
+  {
+   "group": "F03-2 Estados de referencia §78",
+   "name": "25 %: interfase (cm)",
+   "pass": true,
+   "detail": "obtenido=37.52083333333333 ref=37.520833 dif=3.33e-7 tol(½ulp)=5.00e-7"
+  },
+  {
+   "group": "F03-2 Estados de referencia §78",
+   "name": "25 %: masa sedimentada (g)",
+   "pass": true,
+   "detail": "obtenido=2.454369260617027 ref=2.454369 dif=2.61e-7 tol(½ulp)=5.00e-7"
+  },
+  {
+   "group": "F03-2 Estados de referencia §78",
+   "name": "25 %: lecho (mm)",
+   "pass": true,
+   "detail": "obtenido=0.20833333333333337 ref=0.208333 dif=3.33e-7 tol(½ulp)=5.00e-7"
+  },
+  {
+   "group": "F03-2 Estados de referencia §78",
+   "name": "50 %: t (s)",
+   "pass": true,
+   "detail": "obtenido=112.88084593932813 ref=112.880846 dif=6.07e-8 tol(½ulp)=5.00e-7"
+  },
+  {
+   "group": "F03-2 Estados de referencia §78",
+   "name": "50 %: interfase (cm)",
+   "pass": true,
+   "detail": "obtenido=25.04166666666666 ref=25.041667 dif=3.33e-7 tol(½ulp)=5.00e-7"
+  },
+  {
+   "group": "F03-2 Estados de referencia §78",
+   "name": "50 %: masa sedimentada (g)",
+   "pass": true,
+   "detail": "obtenido=4.908738521234054 ref=4.908739 dif=4.79e-7 tol(½ulp)=5.00e-7"
+  },
+  {
+   "group": "F03-2 Estados de referencia §78",
+   "name": "50 %: lecho (mm)",
+   "pass": true,
+   "detail": "obtenido=0.41666666666666674 ref=0.416667 dif=3.33e-7 tol(½ulp)=5.00e-7"
+  },
+  {
+   "group": "F03-2 Estados de referencia §78",
+   "name": "75 %: t (s)",
+   "pass": true,
+   "detail": "obtenido=169.32126890899218 ref=169.321269 dif=9.10e-8 tol(½ulp)=5.00e-7"
+  },
+  {
+   "group": "F03-2 Estados de referencia §78",
+   "name": "75 %: interfase (cm)",
+   "pass": true,
+   "detail": "obtenido=12.562499999999998 ref=12.562500 dif=1.78e-15 tol(½ulp)=5.00e-7"
+  },
+  {
+   "group": "F03-2 Estados de referencia §78",
+   "name": "75 %: masa sedimentada (g)",
+   "pass": true,
+   "detail": "obtenido=7.36310778185108 ref=7.363108 dif=2.18e-7 tol(½ulp)=5.00e-7"
+  },
+  {
+   "group": "F03-2 Estados de referencia §78",
+   "name": "75 %: lecho (mm)",
+   "pass": true,
+   "detail": "obtenido=0.6250000000000001 ref=0.625000 dif=1.11e-16 tol(½ulp)=5.00e-7"
+  },
+  {
+   "group": "F03-2 Estados de referencia §78",
+   "name": "100 %: t (s)",
+   "pass": true,
+   "detail": "obtenido=225.76169187865625 ref=225.761692 dif=1.21e-7 tol(½ulp)=5.00e-7"
+  },
+  {
+   "group": "F03-2 Estados de referencia §78",
+   "name": "100 %: interfase (cm)",
+   "pass": true,
+   "detail": "obtenido=0.08333333333333526 ref=0.083333 dif=3.33e-7 tol(½ulp)=5.00e-7"
+  },
+  {
+   "group": "F03-2 Estados de referencia §78",
+   "name": "100 %: masa sedimentada (g)",
+   "pass": true,
+   "detail": "obtenido=9.817477042468106 ref=9.817477 dif=4.25e-8 tol(½ulp)=5.00e-7"
+  },
+  {
+   "group": "F03-2 Estados de referencia §78",
+   "name": "100 %: lecho (mm)",
+   "pass": true,
+   "detail": "obtenido=0.8333333333333334 ref=0.833333 dif=3.33e-7 tol(½ulp)=5.00e-7"
+  },
+  {
+   "group": "F03-3 Trazadoras P1–P5 y partículas representativas",
+   "name": "P1–P5 en 0.2, 0.4, 0.6, 0.8 y 1.0·H₀",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-3 Trazadoras P1–P5 y partículas representativas",
+   "name": "P5 al final = hb,f (Excel S136)",
+   "pass": true,
+   "detail": "obtenido=0.0008333333333333335 esperado=0.0008333333333333334 dif_rel=1.30e-16 tol=1e-12"
+  },
+  {
+   "group": "F03-3 Trazadoras P1–P5 y partículas representativas",
+   "name": "P1 al final = vb·0.1/(w+vb) (Excel O136 = 1.6667e-4)",
+   "pass": true,
+   "detail": "obtenido=0.0001666666666666667 esperado=0.000166666666666667 dif_rel=1.95e-15 tol=1e-12"
+  },
+  {
+   "group": "F03-3 Trazadoras P1–P5 y partículas representativas",
+   "name": "Todas las trazadoras depositadas al final, velocidad 0",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-3 Trazadoras P1–P5 y partículas representativas",
+   "name": "P3 a 50 s desciende w·t",
+   "pass": true,
+   "detail": "obtenido=0.11055167564366097 esperado=0.11055167564366097 dif_rel=0.00e+0 tol=1e-12"
+  },
+  {
+   "group": "F03-3 Trazadoras P1–P5 y partículas representativas",
+   "name": "Semilla reproducible",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-3 Trazadoras P1–P5 y partículas representativas",
+   "name": "Centros dentro del cilindro menos el margen gráfico",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-3 Trazadoras P1–P5 y partículas representativas",
+   "name": "Alturas iniciales en (0, H₀]",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-3 Trazadoras P1–P5 y partículas representativas",
+   "name": "Distribución vertical estratificada (200 por décimo)",
+   "pass": true,
+   "detail": "200,200,200,200,200,200,200,200,200,200"
+  },
+  {
+   "group": "F03-3 Trazadoras P1–P5 y partículas representativas",
+   "name": "Peso estadístico = N₀/representantes",
+   "pass": true,
+   "detail": "obtenido=60000000.00000001 esperado=60000000.00000001 dif_rel=0.00e+0 tol=1e-12"
+  },
+  {
+   "group": "F03-3 Trazadoras P1–P5 y partículas representativas",
+   "name": "Al final todas las representativas están depositadas",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-3 Trazadoras P1–P5 y partículas representativas",
+   "name": "Al final ninguna representativa queda por encima de hb,f ni bajo el fondo",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-3 Trazadoras P1–P5 y partículas representativas",
+   "name": "Ninguna partícula asciende (sin rebotes ni ascensos)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-3 Trazadoras P1–P5 y partículas representativas",
+   "name": "Sin movimiento lateral (x, z constantes: solo se calcula Y)",
+   "pass": true,
+   "detail": "Por construcción: particleHeights solo devuelve Y."
+  },
+  {
+   "group": "F03-3 Trazadoras P1–P5 y partículas representativas",
+   "name": "Fracción de representativas depositadas ≈ Fsed (50 %)",
+   "pass": true,
+   "detail": "obtenido=0.5 esperado=0.5 dif_rel=0.00e+0 tol=0.02"
+  },
+  {
+   "group": "F03-3 Trazadoras P1–P5 y partículas representativas",
+   "name": "La calidad (500 vs 3000) no altera la física del estado",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-4 Controles, reloj y estados de ejecución",
+   "name": "Estado inicial LISTO",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-4 Controles, reloj y estados de ejecución",
+   "name": "Iniciar funciona",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-4 Controles, reloj y estados de ejecución",
+   "name": "Δtsim = factor·Δtreal (10 s a ×1)",
+   "pass": true,
+   "detail": "obtenido=10 esperado=10 dif_rel=0.00e+0 tol=1e-12"
+  },
+  {
+   "group": "F03-4 Controles, reloj y estados de ejecución",
+   "name": "Pausar congela tiempo e interfase",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-4 Controles, reloj y estados de ejecución",
+   "name": "Reanudar sin salto (solo 1 ms después)",
+   "pass": true,
+   "detail": "obtenido=10.001 esperado=10.001 dif_rel=0.00e+0 tol=1e-9"
+  },
+  {
+   "group": "F03-4 Controles, reloj y estados de ejecución",
+   "name": "Velocidad ×10: 1 s real = 10 s físicos",
+   "pass": true,
+   "detail": "obtenido=20.000999999999998 esperado=20.000999999999998 dif_rel=0.00e+0 tol=1e-9"
+  },
+  {
+   "group": "F03-4 Controles, reloj y estados de ejecución",
+   "name": "El cambio de velocidad no altera la física: zi = H₀ − w·t",
+   "pass": true,
+   "detail": "obtenido=0.45577711870902277 esperado=0.45577711870902277 dif_rel=0.00e+0 tol=1e-12"
+  },
+  {
+   "group": "F03-4 Controles, reloj y estados de ejecución",
+   "name": "Detener conserva el estado",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-4 Controles, reloj y estados de ejecución",
+   "name": "Avanzar un paso (tf/100) con la corrida detenida",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-4 Controles, reloj y estados de ejecución",
+   "name": "La barra temporal consulta estados calculados (seek a 112.880846 s)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-4 Controles, reloj y estados de ejecución",
+   "name": "Retroceder en el tiempo evalúa la solución (t = 0 ⇒ zi = H₀)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-4 Controles, reloj y estados de ejecución",
+   "name": "Reiniciar recupera el estado inicial",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-4 Controles, reloj y estados de ejecución",
+   "name": "30 vs 60 FPS: mismo tiempo físico",
+   "pass": true,
+   "detail": "obtenido=100.00000000000189 esperado=99.9999999999981 dif_rel=3.79e-14 tol=1e-9"
+  },
+  {
+   "group": "F03-4 Controles, reloj y estados de ejecución",
+   "name": "60 vs 144 FPS: misma interfase",
+   "pass": true,
+   "detail": "obtenido=0.2788966487127016 esperado=0.27889664871268227 dif_rel=6.93e-14 tol=1e-9"
+  },
+  {
+   "group": "F03-4 Controles, reloj y estados de ejecución",
+   "name": "Llega a FINALIZADO y no reinicia",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-4 Controles, reloj y estados de ejecución",
+   "name": "El estado final permanece",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-4 Controles, reloj y estados de ejecución",
+   "name": "Cambiar parámetros pausa la corrida",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-4 Controles, reloj y estados de ejecución",
+   "name": "No modifica retroactivamente la corrida activa",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-4 Controles, reloj y estados de ejecución",
+   "name": "Muestra la predicción nueva por separado",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-4 Controles, reloj y estados de ejecución",
+   "name": "No reanuda con cambios pendientes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-4 Controles, reloj y estados de ejecución",
+   "name": "Nueva corrida desde t = 0 con la nueva configuración",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-4 Controles, reloj y estados de ejecución",
+   "name": "Configuración inválida bloquea el inicio (estado ERROR)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-4 Controles, reloj y estados de ejecución",
+   "name": "Restaurar nominal reproduce el Excel",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-4 Controles, reloj y estados de ejecución",
+   "name": "Pestaña oculta congela el reloj",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "F03-4 Controles, reloj y estados de ejecución",
+   "name": "Con tad = 60 s la malla llega a tf + tad y conserva el estado final",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Transferencia de estado simulador ↔ RA (sessionStorage, §67)",
+   "name": "restaurar la misma configuración no marca cambios pendientes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Transferencia de estado simulador ↔ RA (sessionStorage, §67)",
+   "name": "t restaurado = t guardado",
+   "pass": true,
+   "detail": "obtenido=30 esperado=30 dif_rel=0.00e+0 tol=1e-15"
+  },
+  {
+   "group": "Transferencia de estado simulador ↔ RA (sessionStorage, §67)",
+   "name": "queda en pausa (no se reanuda solo)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Transferencia de estado simulador ↔ RA (sessionStorage, §67)",
+   "name": "se puede reanudar",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Transferencia de estado simulador ↔ RA (sessionStorage, §67)",
+   "name": "un cambio real sí marca cambios pendientes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Transferencia de estado simulador ↔ RA (sessionStorage, §67)",
+   "name": "volver al valor activo elimina el aviso de cambios pendientes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Exportación CSV (§85)",
+   "name": "[es] BOM UTF-8 presente",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Exportación CSV (§85)",
+   "name": "[es] separador documentado en cabecera",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Exportación CSV (§85)",
+   "name": "[es] todas las filas tienen 4 columnas",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Exportación CSV (§85)",
+   "name": "[es] tf leído del CSV = tf del motor",
+   "pass": true,
+   "detail": "obtenido=225.761691878656 esperado=225.76169187865625 dif_rel=1.13e-15 tol=1e-14"
+  },
+  {
+   "group": "Exportación CSV (§85)",
+   "name": "[es] serie completa: cabecera + 101 estados",
+   "pass": true,
+   "detail": "filas=102"
+  },
+  {
+   "group": "Exportación CSV (§85)",
+   "name": "[es] serie: 22 columnas por fila",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Exportación CSV (§85)",
+   "name": "[es] serie recorrida hasta tf/2 tiene 51 estados",
+   "pass": true,
+   "detail": "filas=52"
+  },
+  {
+   "group": "Exportación CSV (§85)",
+   "name": "[es] trazadoras: 101 estados × 12 columnas",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Exportación CSV (§85)",
+   "name": "[es] convergencia: 6 iteraciones",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Exportación CSV (§85)",
+   "name": "[es] sensibilidad: 3 filas × 10 columnas",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Exportación CSV (§85)",
+   "name": "[int] BOM UTF-8 presente",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Exportación CSV (§85)",
+   "name": "[int] separador documentado en cabecera",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Exportación CSV (§85)",
+   "name": "[int] todas las filas tienen 4 columnas",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Exportación CSV (§85)",
+   "name": "[int] tf leído del CSV = tf del motor",
+   "pass": true,
+   "detail": "obtenido=225.761691878656 esperado=225.76169187865625 dif_rel=1.13e-15 tol=1e-14"
+  },
+  {
+   "group": "Exportación CSV (§85)",
+   "name": "[int] serie completa: cabecera + 101 estados",
+   "pass": true,
+   "detail": "filas=102"
+  },
+  {
+   "group": "Exportación CSV (§85)",
+   "name": "[int] serie: 22 columnas por fila",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Exportación CSV (§85)",
+   "name": "[int] serie recorrida hasta tf/2 tiene 51 estados",
+   "pass": true,
+   "detail": "filas=52"
+  },
+  {
+   "group": "Exportación CSV (§85)",
+   "name": "[int] trazadoras: 101 estados × 12 columnas",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Exportación CSV (§85)",
+   "name": "[int] convergencia: 6 iteraciones",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Exportación CSV (§85)",
+   "name": "[int] sensibilidad: 3 filas × 10 columnas",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Exportación CSV (§85)",
+   "name": "[es] números con coma decimal no se citan",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Exportación CSV (§85)",
+   "name": "[int] texto con coma se cita",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Exportación CSV (§85)",
+   "name": "[es] texto con punto y coma se cita",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Configuración JSON",
+   "name": "ida y vuelta conserva todas las entradas",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Configuración JSON",
+   "name": "JSON inválido se rechaza",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Configuración JSON",
+   "name": "formato ajeno se rechaza",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Configuración JSON",
+   "name": "entrada fuera de dominio se rechaza",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Panel de validación (runValidationTests)",
+   "name": "sin pruebas FALLIDO",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Panel de validación (runValidationTests)",
+   "name": "al menos 60 pruebas APROBADO",
+   "pass": true,
+   "detail": "aprobadas=62"
+  },
+  {
+   "group": "Panel de validación (runValidationTests)",
+   "name": "pruebas manuales y experimental marcadas PENDIENTE",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Panel de validación (runValidationTests)",
+   "name": "IDs únicos",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Panel de validación (runValidationTests)",
+   "name": "reporte CSV de validación con una fila por prueba",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

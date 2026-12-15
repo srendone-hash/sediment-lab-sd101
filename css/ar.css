@@ -1,0 +1,51 @@
+/* SEDIMENT LAB — SD-101 · estilos de la vista RA (Fase 06). Misma paleta §42. */
+[hidden] { display: none !important; }
+:root { --bg: #0E1D2B; --panel: rgba(20,38,52,.88); --line: #2E4D63; --cyan: #83D4E5; --text: #EAF5FA; --muted: #9FB3C2;
+  --ok: #5AD27A; --warn: #F2C94C; --err: #FF6B6B; --amber: #F2A33A;
+  --font: "IBM Plex Sans", "Segoe UI", Roboto, Arial, sans-serif; --mono: "IBM Plex Mono", Consolas, "Liberation Mono", monospace; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; color: var(--text); font-family: var(--font); font-size: 14px; overflow: hidden; }
+body.ar-idle { background: var(--bg); }
+body.ar-on { background: #000; }
+a { color: var(--cyan); }
+.btn { background: #203748; border: 1px solid var(--line); color: var(--text); border-radius: 7px; padding: 9px 14px; cursor: pointer; text-decoration: none; display: inline-block; font: inherit; min-height: 40px; }
+.btn:disabled { opacity: .4; cursor: default; }
+.btn.accent { background: #1F6F86; border-color: var(--cyan); }
+.btn.warn { border-color: var(--warn); }
+.btn.small { padding: 6px 10px; min-height: 32px; }
+.badge { background: var(--cyan); color: #0E1D2B; border-radius: 4px; padding: 1px 5px; font-size: 11px; font-weight: 700; }
+.intro { position: fixed; inset: 0; display: grid; place-items: center; padding: 16px; overflow-y: auto; }
+.card { background: #1A3042; border: 1px solid var(--line); border-radius: 12px; padding: 18px; max-width: 560px; width: 100%; }
+.brand { display: flex; gap: 10px; align-items: center; margin-bottom: 8px; }
+.steps { padding-left: 20px; line-height: 1.5; }
+.row { display: flex; gap: 10px; flex-wrap: wrap; margin: 12px 0; }
+.note { color: var(--muted); font-size: 12px; }
+.msgs .m { padding: 6px 8px; border-left: 3px solid var(--cyan); background: rgba(131,212,229,.08); margin: 4px 0; font-size: 13px; }
+.msgs .m.ok { border-color: var(--ok); } .msgs .m.err { border-color: var(--err); background: rgba(255,107,107,.1); }
+#arRoot { position: fixed; inset: 0; }
+body.ar-idle #arRoot { display: none; }
+.intro { z-index: 30; }
+#arRoot a-scene { width: 100%; height: 100%; }
+/* AR.js añade el <video> al body con z-index negativo; el HUD queda encima */
+.hud { position: fixed; inset: 0; z-index: 20; pointer-events: none; display: flex; flex-direction: column; justify-content: space-between; padding: env(safe-area-inset-top) 8px calc(8px + env(safe-area-inset-bottom)); }
+.hud > * { pointer-events: auto; }
+.hud-top { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; padding-top: 8px; }
+.hud-top #bFold { margin-left: auto; }
+.hud.folded .fold { display: none; }
+.hud.folded .hud-ctrl { margin-top: auto; }
+.pill { background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 4px 10px; font-size: 12px; }
+.pill.ok { border-color: var(--ok); } .pill.warn { border-color: var(--warn); } .pill.err { border-color: var(--err); }
+.lost { align-self: center; background: rgba(242,201,76,.95); color: #1A1A1A; border-radius: 8px; padding: 10px 14px; max-width: 520px; margin-top: 10px; text-align: center; }
+.hud-read { margin-top: auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.hud-read div { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 5px 8px; }
+.hud-read span { display: block; font-size: 11px; color: var(--muted); }
+.hud-read b { font-family: var(--mono); font-size: 15px; }
+.prog { height: 6px; background: rgba(0,0,0,.4); border-radius: 3px; margin: 6px 0; overflow: hidden; }
+.prog div { height: 100%; background: var(--cyan); width: 0; }
+.hud-params { display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: 11px; background: var(--panel); border-radius: 8px; padding: 5px 8px; }
+.hud-params i { color: var(--muted); font-style: normal; }
+.hud-ctrl { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin-top: 6px; background: var(--panel); border-radius: 8px; padding: 6px; }
+.hud-ctrl label { font-size: 12px; display: inline-flex; gap: 4px; align-items: center; }
+.hud-ctrl select { background: #203748; color: var(--text); border: 1px solid var(--line); border-radius: 5px; padding: 6px; }
+.hud-note { font-size: 10.5px; color: var(--muted); margin-top: 4px; text-shadow: 0 1px 2px #000; }
+@media (max-width: 600px) { .hud-read { grid-template-columns: repeat(2, 1fr); } .hud-read b { font-size: 13px; } }

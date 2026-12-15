@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SEDIMENT LAB — SD-101 · Realidad aumentada (marcador Hiro)</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/ar.css">
+  <!-- Mismas versiones fijadas que index.html. AR.js 3.4.5 (build A-Frame) usa el THREE de A-Frame 1.3.0: un único Three.js. -->
+  <script src="vendor/aframe-1.3.0/aframe-v1.3.0.min.js"></script>
+  <script src="vendor/arjs-3.4.5/aframe/build/aframe-ar.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/physics.js"></script>
+  <script src="js/simulation.js"></script>
+  <script src="js/scene.js"></script>
+</head>
+<body class="ar-idle">
+  <!-- Pantalla previa: la cámara NO se solicita hasta que el usuario pulsa «Activar cámara» (§67) -->
+  <section id="intro" class="intro">
+    <div class="card">
+      <div class="brand"><img src="assets/logo.svg" alt="" width="34" height="34"><div><b>SEDIMENT LAB</b> <span class="badge">SD-101</span><br><small>Realidad aumentada con marcador Hiro</small></div></div>
+      <ol class="steps">
+        <li>Imprima o muestre en otra pantalla el <a href="vendor/arjs-3.4.5/data/images/hiro.png" target="_blank" rel="noopener">marcador Hiro oficial</a> (8–12 cm de lado, con su borde blanco).</li>
+        <li>Pulse <b>Activar cámara</b> y conceda el permiso del navegador.</li>
+        <li>Apunte la cámara al marcador: el sedimentador aparece sobre él con el mismo estado físico de la simulación.</li>
+      </ol>
+      <div id="envMsgs" class="msgs"></div>
+      <div class="row">
+        <button id="bActivate" class="btn accent">Activar cámara</button>
+        <a href="index.html" id="bBack0" class="btn">Volver al simulador</a>
+      </div>
+      <p class="note">La cámara solo funciona con HTTPS (por ejemplo, GitHub Pages) o en <code>localhost</code>. El video no se guarda ni se envía a ningún servidor: se procesa en el propio navegador.</p>
+    </div>
+  </section>
+
+  <div id="arRoot"></div>
+
+  <!-- Interfaz superpuesta (§66) -->
+  <section id="hud" class="hud" hidden>
+    <div class="hud-top">
+      <div class="pill" id="camState">Cámara: inactiva</div>
+      <div class="pill" id="markState">Marcador: no detectado</div>
+      <div class="pill" id="simState">LISTO</div>
+      <button id="bFold" class="btn small" aria-pressed="false">Ocultar panel</button>
+      <button id="bExit" class="btn small">Salir de RA</button>
+    </div>
+    <div id="lostMsg" class="lost" hidden>Marcador perdido: la simulación quedó en <b>pausa</b>. Vuelva a enfocar el marcador y pulse <b>Reanudar</b>.</div>
+    <div class="hud-read fold">
+      <div><span>t</span><b id="rT">0.00 s</b></div>
+      <div><span>t<sub>f</sub></span><b id="rTf">—</b></div>
+      <div><span>z<sub>i</sub></span><b id="rZi">—</b></div>
+      <div><span>Sedimentado</span><b id="rF">—</b></div>
+    </div>
+    <div class="prog fold"><div id="progBar"></div></div>
+    <div class="hud-params fold" id="params"></div>
+    <div class="hud-ctrl">
+      <button id="bStart" class="btn accent">Iniciar</button>
+      <button id="bPause" class="btn warn">Pausar</button>
+      <button id="bResume" class="btn">Reanudar</button>
+      <button id="bReset" class="btn">Reiniciar</button>
+      <label>Velocidad <select id="speed"><option value="1">1×</option><option value="2">2×</option><option value="5">5×</option><option value="10" selected>10×</option><option value="25">25×</option><option value="50">50×</option></select></label>
+      <label><input type="checkbox" id="chkLabels" checked> Etiquetas</label>
+      <label>Escala visual <input type="range" id="scale" min="1.5" max="6" step="0.1" value="2.5"> <span id="scaleVal"></span></label>
+    </div>
+    <div class="hud-note fold">Modelo a escala visual sobre el marcador; las magnitudes físicas y el reloj son los del simulador (SI). Partículas ampliadas para visualización.</div>
+  </section>
+
+  <script src="js/ar.js"></script>
+</body>
+</html>

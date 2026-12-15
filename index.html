@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SEDIMENT LAB — SD-101 Engineering Simulator</title>
+  <meta name="description" content="Laboratorio virtual de sedimentación gravitacional y realidad aumentada. Mecánica de Fluidos II, Universidad del Atlántico.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="vendor/katex-0.16.11/katex.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Bibliotecas fijadas (copias locales, sin «latest»): A-Frame 1.3.0 incluye su propio Three.js. -->
+  <script src="vendor/aframe-1.3.0/aframe-v1.3.0.min.js"></script>
+  <script src="vendor/katex-0.16.11/katex.min.js"></script>
+  <script src="vendor/qrcode-generator-1.4.4/qrcode.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/physics.js"></script>
+  <script src="js/simulation.js"></script>
+  <script src="js/data/excel-states.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/export.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/scene.js"></script>
+</head>
+<body data-module="simulacion" data-tab="simular">
+  <header class="top">
+    <div class="brand">
+      <img src="assets/logo.svg" alt="" class="logo" width="34" height="34">
+      <div>
+        <div class="brand-name">SEDIMENT LAB <span class="badge">SD-101</span></div>
+        <div class="brand-sub">SD-101 · Engineering Simulator — Laboratorio virtual de sedimentación gravitacional y realidad aumentada</div>
+      </div>
+    </div>
+    <nav class="modules" aria-label="Módulos">
+      <button data-go="simulacion" class="on">Simulación</button>
+      <button data-go="diseno">Diseño</button>
+      <button data-go="comparador">Comparador</button>
+      <button data-go="graficas">Gráficas</button>
+      <button data-go="balances">Balances</button>
+      <button data-go="fuerzas">Fuerzas</button>
+      <button data-go="validacion">Validación</button>
+      <button data-go="fundamentos">Fundamentos</button>
+      <button data-go="qr">Acceso QR</button>
+    </nav>
+    <div class="top-right">
+      <span id="statusPill" class="pill">LISTO</span>
+      <button id="btnAR" class="btn accent" title="Realidad aumentada con el marcador Hiro">RA Hiro</button>
+      <button id="btnSust" class="btn" title="Modo sustentación para Video Beam">Sustentación</button>
+      <button id="btnHelp" class="btn icon" title="Ayuda" aria-label="Ayuda">?</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <!-- 01 · CONFIGURACIÓN -->
+    <aside id="left" class="panel" aria-label="Configuración">
+      <div class="panel-head"><h2>01 · CONFIGURACIÓN</h2><button class="collapse" data-collapse="left" aria-label="Contraer">⟨</button></div>
+      <div class="panel-body">
+        <div class="field">
+          <label>Tipo de sedimentación</label>
+          <div class="seg" id="modeSeg">
+            <button data-mode="libre">I · Libre</button>
+            <button data-mode="obstaculizado" class="on">III · Obstaculizada</button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="expSel">Experiencia</label>
+          <div class="row">
+            <select id="expSel"></select>
+            <button id="btnLoadExp" class="btn small">Cargar</button>
+          </div>
+          <p id="expNote" class="hint"></p>
+        </div>
+        <div id="sliders"></div>
+        <div class="btn-row">
+          <button id="btnNominal" class="btn">Restaurar nominal</button>
+          <button id="btnApply" class="btn accent">Aplicar configuración</button>
+        </div>
+        <div id="cfgMsgs" class="msgs"></div>
+        <div class="btn-row">
+          <button id="btnExportCfg" class="btn small">Exportar JSON</button>
+          <label class="btn small file">Importar JSON<input type="file" id="fileCfg" accept="application/json,.json" hidden></label>
+        </div>
+      </div>
+    </aside>
+
+    <!-- 02 · LABORATORIO 3D -->
+    <section id="center" aria-label="Laboratorio 3D">
+      <div class="panel-head center-head">
+        <h2>02 · LABORATORIO 3D</h2>
+        <div class="toolbar" id="toolbar">
+          <div class="seg" id="viewMode">
+            <button data-vm="exterior">Exterior</button>
+            <button data-vm="interior" class="on">Interior</button>
+            <button data-vm="corte">Corte</button>
+          </div>
+          <button class="btn small" id="btnAutoZoom" title="Cámara científica siguiendo la interfase">Zoom automático</button>
+          <button class="btn small accent" id="btnAR2">RA Hiro</button>
+          <div class="menu">
+            <button class="btn small" id="btnTools" aria-haspopup="true">Herramientas ▾</button>
+            <div class="menu-pop" id="toolsPop" hidden>
+              <button data-act="autorot">Giro automático</button>
+              <button data-act="center">Centrar / restablecer</button>
+              <button data-act="zin">Acercar</button>
+              <button data-act="zout">Alejar</button>
+              <button data-act="frontal">Vista frontal</button>
+              <button data-act="lateral">Vista lateral</button>
+              <button data-act="superior">Vista superior</button>
+              <button data-act="isometrica">Vista isométrica</button>
+              <button data-act="lupa">Lupa del lecho</button>
+              <button data-act="micro">Vista microscópica (fuerzas)</button>
+              <button data-act="forces">Vectores de fuerzas en P3</button>
+              <button data-act="dims">Cotas</button>
+              <button data-act="labels">Etiquetas</button>
+              <button data-act="layers">Capas…</button>
+              <button data-act="full">Pantalla completa</button>
+            </div>
+          </div>
+          <label class="q">Calidad
+            <select id="qualSel"><option value="bajo">Baja (600)</option><option value="medio" selected>Media (1500)</option><option value="alto">Alta (3000)</option></select>
+          </label>
+        </div>
+      </div>
+      <div class="viewer" id="viewer">
+        <a-scene id="scene" embedded renderer="antialias: true; colorManagement: true; physicallyCorrectLights: false"
+                 vr-mode-ui="enabled: false" background="color: #122737" loading-screen="enabled: false" device-orientation-permission-ui="enabled: false">
+          <a-entity light="type: ambient; intensity: 0.75; color: #DDEFFF"></a-entity>
+          <a-entity light="type: directional; intensity: 0.7; color: #FFFFFF" position="0.6 1.4 0.9"></a-entity>
+          <a-entity light="type: directional; intensity: 0.25; color: #9FD8EA" position="-0.8 0.6 -0.6"></a-entity>
+          <a-entity id="model" sd101-model="quality: medio; mode: interior" sd-sci-cam="enabled: true; target: interfase; mag: 3"></a-entity>
+          <a-entity id="cam" camera="fov: 40; near: 0.005; far: 20" sd-orbit look-controls="enabled: false" wasd-controls="enabled: false"></a-entity>
+        </a-scene>
+        <div class="viewer-tag">Partículas representativas ampliadas para visualización · dp físico = <span id="tagDp">50 µm</span> · Modelo macroscópico (no CFD/DEM)</div>
+        <div class="viewer-time"><span id="vtTime">t = 0.00 s</span><span id="vtState">LISTO</span></div>
+        <div id="pendingBanner" class="pending" hidden>Configuración modificada: la corrida actual está en pausa y no cambia. Las lecturas «Predicción» corresponden a la nueva configuración. Pulse <b>Aplicar configuración</b> para empezar desde t = 0.</div>
+        <div id="sciFrame" class="sci-frame">
+          <div class="sci-head">
+            <span>Cámara científica — Interface Tracking</span>
+            <span class="sci-btns">
+              <button data-sci="min" title="Minimizar">–</button>
+              <button data-sci="max" title="Maximizar">□</button>
+              <button data-sci="close" title="Cerrar">×</button>
+            </span>
+          </div>
+          <div class="sci-ctrl">
+            <select id="sciTarget">
+              <option value="interfase">Seguir interfase</option>
+              <option value="P1">Seguir P1</option><option value="P2">Seguir P2</option><option value="P3">Seguir P3</option>
+              <option value="P4">Seguir P4</option><option value="P5">Seguir P5</option>
+              <option value="lecho">Inspeccionar lecho</option>
+            </select>
+            <select id="sciMag"><option>2</option><option selected>3</option><option>5</option><option>10</option></select>
+          </div>
+          <div class="sci-info" id="sciInfo"></div>
+        </div>
+        <button id="sciRestore" class="btn small sci-restore" hidden>Cámara científica</button>
+        <div id="layersPop" class="layers-pop" hidden></div>
+      </div>
+    </section>
+
+    <!-- 03 · INSTRUMENTACIÓN -->
+    <aside id="right" class="panel" aria-label="Instrumentación">
+      <div class="panel-head"><h2>03 · INSTRUMENTACIÓN</h2><button class="collapse" data-collapse="right" aria-label="Contraer">⟩</button></div>
+      <div class="panel-body" id="instr"></div>
+    </aside>
+
+    <!-- Módulos secundarios (no reinician la simulación) -->
+    <section id="modulePane" class="module-pane" aria-live="polite" hidden></section>
+  </main>
+
+  <footer class="bottom">
+    <div class="playbar">
+      <div class="pb-btns">
+        <button id="bStart" class="btn accent">INICIAR</button>
+        <button id="bPause" class="btn warn">PAUSAR</button>
+        <button id="bResume" class="btn">REANUDAR</button>
+        <button id="bStop" class="btn">DETENER</button>
+        <button id="bReset" class="btn">REINICIAR</button>
+        <button id="bStep" class="btn">AVANZAR UN PASO</button>
+      </div>
+      <div class="pb-time">
+        <div class="tnums"><span>t <b id="pbT">0.00</b> s</span><span>tf <b id="pbTf">—</b> s</span><span>restante <b id="pbRem">—</b> s</span><span>sedimentado <b id="pbPct">0.0</b> %</span></div>
+        <input type="range" id="pbSeek" min="0" max="1000" value="0" step="1" aria-label="Barra temporal">
+        <div class="quick"><span>Ir a:</span><button data-q="0">0 %</button><button data-q="0.25">25 %</button><button data-q="0.5">50 %</button><button data-q="0.75">75 %</button><button data-q="1">100 %</button></div>
+      </div>
+      <label class="pb-speed">Velocidad
+        <select id="pbSpeed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="5">5×</option><option value="10">10×</option><option value="25">25×</option><option value="50">50×</option></select>
+      </label>
+    </div>
+    <div class="eqstrip" id="eqstrip">
+      <button data-eq="stokes" class="eq">Stokes: <span class="k" data-tex="v_{t,S}=\dfrac{g\,d_p^{2}\,\Delta\rho}{18\,\mu}"></span></button>
+      <button data-eq="sn" class="eq">Schiller–Naumann: <span class="k" data-tex="C_D=\dfrac{24}{Re_p}\left(1+0.15\,Re_p^{0.687}\right)"></span></button>
+      <button data-eq="rz" class="eq">Richardson–Zaki: <span class="k" data-tex="v_h=v_t\,(1-\alpha_0)^{n}"></span></button>
+      <button data-eq="bal" class="eq">Balance de sólidos: <span class="k" data-tex="m_{s,0}=m_{s,su}+m_{s,b}"></span></button>
+      <button data-eq="tf" class="eq">Tiempo final: <span class="k" data-tex="t_f=\dfrac{H_0}{w+v_b}"></span></button>
+    </div>
+  </footer>
+
+  <nav class="mtabs" aria-label="Navegación móvil">
+    <button data-tab="simular" class="on">Simular</button>
+    <button data-tab="parametros">Parámetros</button>
+    <button data-tab="resultados">Resultados</button>
+    <button data-tab="graficas">Gráficas</button>
+    <button data-tab="mas">Más</button>
+  </nav>
+
+  <div id="modal" class="modal" hidden role="dialog" aria-modal="true">
+    <div class="modal-card"><button class="modal-x" id="modalX" aria-label="Cerrar">×</button><div id="modalBody"></div></div>
+  </div>
+  <div id="tour" class="tour" hidden></div>
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="js/ui.js"></script>
+</body>
+</html>

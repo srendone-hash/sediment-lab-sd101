@@ -1,0 +1,335 @@
+{
+ "fecha": "2026-12-15T09:16:33.281001+00:00",
+ "navegador": "Chromium 158.0.8127.88 (sin interfaz, WebGL por SwiftShader)",
+ "sistema": "Linux-6.18.44-fc-v1782-x86_64-with-glibc2.39",
+ "url": "http://localhost:8765",
+ "resumen": {
+  "APROBADO": 39,
+  "PENDIENTE": 7
+ },
+ "resultados": [
+  {
+   "id": "C-00",
+   "requisito": "§81",
+   "descripcion": "Carga inicial: estado LISTO, t = 0, zi = H0",
+   "estado": "APROBADO",
+   "evidencia": "{\"st\": \"LISTO\", \"t\": 0, \"zi\": 0.5, \"hb\": 0, \"pend\": false, \"tf\": 225.76169187865625, \"run\": 1, \"pb\": 1}"
+  },
+  {
+   "id": "C-01",
+   "requisito": "§81",
+   "descripcion": "Iniciar: EJECUTANDO y t avanza",
+   "estado": "APROBADO",
+   "evidencia": "t=2.1141 s"
+  },
+  {
+   "id": "C-02",
+   "requisito": "§81",
+   "descripcion": "Pausar congela la dinámica (t y zi constantes 1.2 s)",
+   "estado": "APROBADO",
+   "evidencia": "t=2.784000 → 2.784000"
+  },
+  {
+   "id": "C-03",
+   "requisito": "§81",
+   "descripcion": "Reanudar sin salto (Δt ≤ factor·Δt_real)",
+   "estado": "APROBADO",
+   "evidencia": "Δt_sim=0.1515 s; Δt_real=0.877 s"
+  },
+  {
+   "id": "C-04",
+   "requisito": "§81",
+   "descripcion": "Detener conserva el estado",
+   "estado": "APROBADO",
+   "evidencia": "t=4.1684 s"
+  },
+  {
+   "id": "C-05",
+   "requisito": "§81",
+   "descripcion": "Reiniciar recupera el estado inicial",
+   "estado": "APROBADO",
+   "evidencia": "{\"st\": \"LISTO\", \"t\": 0, \"zi\": 0.5, \"hb\": 0, \"pend\": false, \"tf\": 225.76169187865625, \"run\": 3, \"pb\": 1}"
+  },
+  {
+   "id": "C-06",
+   "requisito": "§81",
+   "descripcion": "Restaurar nominal reproduce tf del Excel (225.761691878656 s)",
+   "estado": "APROBADO",
+   "evidencia": "tf=225.76169187865625"
+  },
+  {
+   "id": "C-07",
+   "requisito": "§81",
+   "descripcion": "Avanzar un paso = tf/100",
+   "estado": "APROBADO",
+   "evidencia": "t=2.2576169187865625"
+  },
+  {
+   "id": "C-08",
+   "requisito": "§81",
+   "descripcion": "Barra temporal consulta estados calculados (50 %)",
+   "estado": "APROBADO",
+   "evidencia": "{\"t\": 112.88084593932813, \"zi\": 0.2504166666666666, \"ziRef\": 0.2504166666666666, \"hb\": 0.00041666666666666675, \"hbRef\": 0.00041666666666666675}"
+  },
+  {
+   "id": "C-09",
+   "requisito": "§81",
+   "descripcion": "Cambiar la velocidad de reproducción no altera la física",
+   "estado": "APROBADO",
+   "evidencia": "[[0.5, 225.76169187865625, 0.27889664871267805], [1, 225.76169187865625, 0.27889664871267805], [10, 225.76169187865625, 0.27889664871267805], [50, 225.76169187865625, 0.27889664871267805]]"
+  },
+  {
+   "id": "C-10",
+   "requisito": "§81/§74",
+   "descripcion": "Cámaras, calidad y modo de corte no alteran resultados",
+   "estado": "APROBADO",
+   "evidencia": "antes={'st': 'PAUSADO', 't': 112.88084593932813, 'zi': 0.2504166666666666, 'hb': 0.00041666666666666675, 'pend': False, 'tf': 225.76169187865625, 'run': 5, 'pb': 1} después={'st': 'PAUSADO', 't': 112.88084593932813, 'zi': 0.2504166666666666, 'hb': 0.00041666666666666675, 'pend': False, 'tf': 225.76169187865625, 'run': 5, 'pb': 1}"
+  },
+  {
+   "id": "C-11",
+   "requisito": "§81",
+   "descripcion": "Cambiar de módulo (9 módulos) no pierde el estado",
+   "estado": "APROBADO",
+   "evidencia": "{'st': 'PAUSADO', 't': 112.88084593932813, 'zi': 0.2504166666666666, 'hb': 0.00041666666666666675, 'pend': False, 'tf': 225.76169187865625, 'run': 5, 'pb': 1} → {'st': 'PAUSADO', 't': 112.88084593932813, 'zi': 0.2504166666666666, 'hb': 0.00041666666666666675, 'pend': False, 'tf': 225.76169187865625, 'run': 5, 'pb': 1}"
+  },
+  {
+   "id": "C-12",
+   "requisito": "§81",
+   "descripcion": "Cambiar parámetros no modifica la corrida activa (pausa + cambios pendientes)",
+   "estado": "APROBADO",
+   "evidencia": "{\"st\": \"PAUSADO\", \"t\": 113.40684593932812, \"zi\": 0.24925366303889535, \"hb\": 0.0004186082420051831, \"pend\": true, \"tf\": 225.76169187865625, \"run\": 5, \"pb\": 1}"
+  },
+  {
+   "id": "C-13",
+   "requisito": "§81",
+   "descripcion": "Configuración inválida (ρp < ρf) bloquea el inicio",
+   "estado": "APROBADO",
+   "evidencia": "{\"ret\": false, \"st\": \"ERROR\", \"t\": 0}"
+  },
+  {
+   "id": "V-inicio",
+   "requisito": "§82",
+   "descripcion": "Estado inicio: interfase y lecho en su posición, superficie constante, ninguna partícula atraviesa paredes",
+   "estado": "APROBADO",
+   "evidencia": "{\"zi\": 0.5, \"ifaceY\": 0.5, \"surfY\": 0.5, \"H0\": 0.5, \"bedY\": 0, \"hb\": 0, \"vis\": 1500, \"ocultasEnLecho\": 0, \"out\": 0, \"below\": 0, \"above\": 0, \"maxr\": 0.048673991441929375, \"R\": 0.05, \"st\": \"PAUSADO\"}; captura capturas/escena_inicio.png"
+  },
+  {
+   "id": "V-mitad",
+   "requisito": "§82",
+   "descripcion": "Estado mitad: interfase y lecho en su posición, superficie constante, ninguna partícula atraviesa paredes",
+   "estado": "APROBADO",
+   "evidencia": "{\"zi\": 0.2504166666666666, \"ifaceY\": 0.2504166666666666, \"surfY\": 0.5, \"H0\": 0.5, \"bedY\": 0.00041666666666666675, \"hb\": 0.00041666666666666675, \"vis\": 750, \"ocultasEnLecho\": 750, \"out\": 0, \"below\": 0, \"above\": 0, \"maxr\": 0.048652480714850274, \"R\": 0.05, \"st\": \"PAUSADO\"}; captura capturas/escena_mitad.png"
+  },
+  {
+   "id": "V-final",
+   "requisito": "§82",
+   "descripcion": "Estado final: interfase y lecho en su posición, superficie constante, ninguna partícula atraviesa paredes",
+   "estado": "APROBADO",
+   "evidencia": "{\"zi\": 0.0008333333333333526, \"ifaceY\": 0.0008333333333333526, \"surfY\": 0.5, \"H0\": 0.5, \"bedY\": 0.0008333333333333334, \"hb\": 0.0008333333333333334, \"vis\": 0, \"ocultasEnLecho\": 1500, \"out\": 0, \"below\": 0, \"above\": 0, \"maxr\": 0, \"R\": 0.05, \"st\": \"FINALIZADO\"}; captura capturas/escena_final.png"
+  },
+  {
+   "id": "V-lupa",
+   "requisito": "§82",
+   "descripcion": "Cámara científica con escala declarada (aumento y región observada)",
+   "estado": "APROBADO",
+   "evidencia": "{\"mag\": 3, \"regionH\": 0.15839261709845823, \"y\": 0.0008333333333333526}"
+  },
+  {
+   "id": "H-40",
+   "requisito": "§40",
+   "descripcion": "Herramienta de medición: w = −Δzi/Δt coincide con w del modelo (t₁ = 10 s, t₂ = 100 s)",
+   "estado": "APROBADO",
+   "evidencia": "zi(t₁) = 47.7890 cm · zi(t₂) = 27.8897 cmw medida = 2.211034 mm/s · w del modelo = 2.211034 mm/s · diferencia relativa 1.96e-16"
+  },
+  {
+   "id": "H-56",
+   "requisito": "§56",
+   "descripcion": "10 experiencias preconfiguradas cargan la configuración exacta (7 directas + 3 en el comparador)",
+   "estado": "APROBADO",
+   "evidencia": "[{\"id\": \"libre\", \"ok\": true, \"tf\": 225.05144763361525, \"mode\": \"libre\"}, {\"id\": \"nominal\", \"ok\": true, \"tf\": 225.76169187865625, \"mode\": \"obstaculizado\"}, {\"id\": \"obs5\", \"ok\": true, \"tf\": 261.9092722548536, \"mode\": \"obstaculizado\"}, {\"id\": \"obs10\", \"ok\": true, \"tf\": 306.15776891935343, \"mode\": \"obstaculizado\"}, {\"id\": \"finas\", \"ok\": true, \"tf\": 5456.042626274267, \"mode\": \"obstaculizado\"}, {\"id\": \"gruesas\", \"ok\": true, \"tf\": 20.233369312223047, \"mode\": \"obstaculizado\"}, {\"id\": \"visc\", \"ok\": true, \"tf\": 1228.6344887391772, \"mode\": \"obstaculizado\"}, {\"id\": \"drho\", \"cmp\": true, \"ok\": true, \"tfA\": 225.76169187865625, \"tfB\": 662.3956857061339}, {\"id\": \"geo\", \"cmp\": true, \"ok\": true, \"tfA\": 225.76169187865625, \"tfB\": 451.5233837573125}, {\"id\": \"poro\", \"cmp\": true, \"ok\": true, \"tfA\": 225.78524798173203, \"tfB\": 225.6863123488136}]"
+  },
+  {
+   "id": "H-57",
+   "requisito": "§57",
+   "descripcion": "Comparador con reloj común: un solo t para A y B; A termina antes (225.8 s) y conserva su estado final mientras B sigue",
+   "estado": "APROBADO",
+   "evidencia": "{\"etiqueta\": \"t = 150.00 s\", \"ziA150\": 0.16834497306901708, \"ziB150\": 0.23750452052303794, \"estadoA240\": \"FINALIZADO\", \"estadoB240\": \"SEDIMENTANDO\", \"tfA\": 225.76169187865625, \"tfB\": 261.9092722548536, \"tTras1s\": 8.527000000001863, \"dtReal\": 1.126}"
+  },
+  {
+   "id": "U-escritorio",
+   "requisito": "§69",
+   "descripcion": "escritorio 1440×900: sin desplazamiento horizontal ni pérdida de estado",
+   "estado": "APROBADO",
+   "evidencia": "{\"sw\": 1440, \"iw\": 1440, \"sh\": 900, \"ih\": 900}"
+  },
+  {
+   "id": "U-portatil",
+   "requisito": "§69",
+   "descripcion": "portatil 1024×768: sin desplazamiento horizontal ni pérdida de estado",
+   "estado": "APROBADO",
+   "evidencia": "{\"sw\": 1024, \"iw\": 1024, \"sh\": 768, \"ih\": 768}"
+  },
+  {
+   "id": "U-tableta",
+   "requisito": "§69",
+   "descripcion": "tableta 768×1024: sin desplazamiento horizontal ni pérdida de estado",
+   "estado": "APROBADO",
+   "evidencia": "{\"sw\": 768, \"iw\": 768, \"sh\": 1024, \"ih\": 1024}"
+  },
+  {
+   "id": "U-movil_vertical",
+   "requisito": "§69",
+   "descripcion": "movil_vertical 390×844: sin desplazamiento horizontal ni pérdida de estado",
+   "estado": "APROBADO",
+   "evidencia": "{\"sw\": 390, \"iw\": 390, \"sh\": 844, \"ih\": 844}"
+  },
+  {
+   "id": "U-movil_horizontal",
+   "requisito": "§69",
+   "descripcion": "movil_horizontal 844×390: sin desplazamiento horizontal ni pérdida de estado",
+   "estado": "APROBADO",
+   "evidencia": "{\"sw\": 844, \"iw\": 844, \"sh\": 390, \"ih\": 390}"
+  },
+  {
+   "id": "U-tabs",
+   "requisito": "§69",
+   "descripcion": "Pestañas inferiores Simular/Parámetros/Resultados/Gráficas/Más accesibles en móvil",
+   "estado": "APROBADO",
+   "evidencia": "clic en las 5 pestañas"
+  },
+  {
+   "id": "U-sust",
+   "requisito": "§70",
+   "descripcion": "Modo sustentación: equipo maximizado (≥ 60 % del ancho) y pausa visible",
+   "estado": "APROBADO",
+   "evidencia": "{\"w\": 921.609375, \"h\": 550.390625, \"pause\": true, \"sust\": true}"
+  },
+  {
+   "id": "A-72",
+   "requisito": "§72",
+   "descripcion": "Funciones equivalentes de §72 disponibles (exitAR en ar.html)",
+   "estado": "APROBADO",
+   "evidencia": "{\"miss\": [], \"csvLen\": 2279, \"bom\": true}"
+  },
+  {
+   "id": "A-84",
+   "requisito": "§84",
+   "descripcion": "Panel de validación en el navegador sin pruebas FALLIDO",
+   "estado": "APROBADO",
+   "evidencia": "{\"APROBADO\": 62, \"PENDIENTE\": 4}"
+  },
+  {
+   "id": "A-86",
+   "requisito": "§86/§68",
+   "descripcion": "Centro QR: «URL pública pendiente de configuración», sin QR sin confirmación, PNG con la URL exacta",
+   "estado": "APROBADO",
+   "evidencia": "{\"estadoInicial\": \"URL p\\u00fablica pendiente de configuraci\\u00f3n\", \"qrSinConfirmar\": false, \"decodificado\": \"https://ejemplo.invalid/sd101/\", \"nota\": \"URL de prueba .invalid; no es la URL p\\u00fablica\"}"
+  },
+  {
+   "id": "A-71",
+   "requisito": "§71",
+   "descripcion": "Sin solicitudes a dominios externos (todo local, versiones fijadas)",
+   "estado": "APROBADO",
+   "evidencia": "[]"
+  },
+  {
+   "id": "R-01",
+   "requisito": "§67",
+   "descripcion": "Entrada a RA conserva configuración y t; la cámara no se abre antes del botón",
+   "estado": "APROBADO",
+   "evidencia": "{\"t\": 56.44042296966406, \"s\": \"PAUSADO\", \"p\": false, \"cam\": \"inactiva\"}"
+  },
+  {
+   "id": "R-02",
+   "requisito": "§64",
+   "descripcion": "Cámara activa y marcador Hiro detectado (video simulado)",
+   "estado": "APROBADO",
+   "evidencia": "detectado a 0.25 s; captura capturas/ra_marcador_detectado.png"
+  },
+  {
+   "id": "R-03",
+   "requisito": "§65",
+   "descripcion": "Animación y reloj en RA (reanudar desde t guardado)",
+   "estado": "APROBADO",
+   "evidencia": "{\"s\": \"EJECUTANDO\", \"t\": 57.273222969664126}"
+  },
+  {
+   "id": "R-04",
+   "requisito": "§66",
+   "descripcion": "Pérdida del marcador: pausa y aviso",
+   "estado": "APROBADO",
+   "evidencia": "{\"s\": \"PAUSADO\", \"msg\": true}"
+  },
+  {
+   "id": "R-05",
+   "requisito": "§66",
+   "descripcion": "Recuperación del marcador sin reanudación automática",
+   "estado": "APROBADO",
+   "evidencia": "{\"s\": \"PAUSADO\"}"
+  },
+  {
+   "id": "R-06",
+   "requisito": "§67",
+   "descripcion": "Salida de RA: vuelve al simulador con el mismo t, en pausa, sin cambios pendientes",
+   "estado": "APROBADO",
+   "evidencia": "{\"t\": 62.57532296966407, \"s\": \"PAUSADO\", \"p\": false}"
+  },
+  {
+   "id": "E-00",
+   "requisito": "general",
+   "descripcion": "Sin errores de JavaScript ni console.error en toda la sesión",
+   "estado": "APROBADO",
+   "evidencia": "[]"
+  },
+  {
+   "id": "M-RA-01",
+   "requisito": "§83/§70",
+   "descripcion": "Permisos de cámara en teléfono real (Android/iOS)",
+   "estado": "PENDIENTE",
+   "evidencia": "Requiere dispositivo físico o publicación; no ejecutada en este entorno"
+  },
+  {
+   "id": "M-RA-02",
+   "requisito": "§83/§70",
+   "descripcion": "Estabilidad del anclaje con marcador impreso e iluminación real",
+   "estado": "PENDIENTE",
+   "evidencia": "Requiere dispositivo físico o publicación; no ejecutada en este entorno"
+  },
+  {
+   "id": "M-RA-03",
+   "requisito": "§83/§70",
+   "descripcion": "Liberación de cámara al salir (indicador del sistema operativo)",
+   "estado": "PENDIENTE",
+   "evidencia": "Requiere dispositivo físico o publicación; no ejecutada en este entorno"
+  },
+  {
+   "id": "M-RA-04",
+   "requisito": "§83/§70",
+   "descripcion": "Funcionamiento bajo HTTPS en GitHub Pages",
+   "estado": "PENDIENTE",
+   "evidencia": "Requiere dispositivo físico o publicación; no ejecutada en este entorno"
+  },
+  {
+   "id": "M-RA-05",
+   "requisito": "§83/§70",
+   "descripcion": "Rendimiento (FPS) en teléfono de gama media",
+   "estado": "PENDIENTE",
+   "evidencia": "Requiere dispositivo físico o publicación; no ejecutada en este entorno"
+  },
+  {
+   "id": "M-VB-01",
+   "requisito": "§83/§70",
+   "descripcion": "Legibilidad en Video Beam (modo sustentación)",
+   "estado": "PENDIENTE",
+   "evidencia": "Requiere dispositivo físico o publicación; no ejecutada en este entorno"
+  },
+  {
+   "id": "M-QR-01",
+   "requisito": "§83/§70",
+   "descripcion": "QR generado con la URL real publicada abre el simulador",
+   "estado": "PENDIENTE",
+   "evidencia": "Requiere dispositivo físico o publicación; no ejecutada en este entorno"
+  }
+ ],
+ "nota": "WebGL por software: los tiempos y FPS no representan dispositivos reales. La RA se probó con cámara simulada (video del marcador Hiro oficial)."
+}
